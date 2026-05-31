@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="bootstrap/all.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+  </head>
+
+  <body>
+    <!-- Navbar start-->
+    <nav class="navbar navbar-expand  bg-light sticky-top">
+      <div class="container">
+          <!--logo-->
+        <a class="navbar-brand" href="start.html">
+          <i class="fa-solid fa-utensils" id="lll"></i>
+        </a>
+        <!--end logo-->
+          <!--navbar items-->
+        <ul class="navbar-nav ms-auto mb-0">
+          <li class="nav-item"><a class="nav-link" href="start.html">Home</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reveiw.html">Rating</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">Contact Us</a>
+          </li>
+        </ul>
+          <!--items end-->
+<!-- login button -->
+        <div class="d-flex align-items-center">
+          <!-- search button -->
+          <div class="search px-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+           <!-- search button end -->
+          
+         
+          <a href="signup.html" class="btn btn-warning rounded-pill">Login</a>
+        </div>
+      </div>
+      <!-- login button end -->
+        <!--cart button-->
+       <div class="me-5 position-relative">
+  <i class="fa-solid fa-cart-plus fa-2x"></i>
+  <span id="cart-count" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+</div>
+     <!-- cart button end -->
+
+
+    </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- main start -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center justify-content-between">
+          <!-- Text -->
+          <div class="col-lg-6">
+            <h1>Enjoy Our<br />Delicious Meal</h1>
+            <!-- button -->
+            <a href="booktable.html" class="btn btn-warning mt-3">Book A Table</a>
+          </div>
+
+          <!-- Image -->
+          <div class="col-lg-6 img-box">
+            <img src="images/food.jpg" alt="food" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- main end -->
+    <!-- popular items -->
+    <section class="popularItems">
+      <div>
+        <h1>-Most Popular Items-</h1>
+      </div>
+    </section>
+    <!-- Meals -->
+    <section class="males">
+      <div>
+        <table>
+          <tr>
+          <td>
+                <img src="images/pizza.jpg" alt="pizza" /> Pizza
+                <label>110<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+           <td>
+                <img src="images/Suchi.jpeg" alt="suchi" /> Suchi
+                <label>180<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+          </tr>
+          <tr>
+           <td>
+                <img src="images/Tacos.jpg" alt="Tacos" /> Tacos
+                <label>220<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+           <td>
+                <img src="images/Croissant.jpeg" alt="Croissant" /> Croissant
+                <label>110<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+          </tr>
+          <tr>
+           
+              <td>
+                <img src="images/Paella.jpg" alt="Paella" /> Paella
+                <label>300<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+            <td>
+                <img src="images/Butter Chicken.jpeg" alt="butter chicken" />
+                ButterChicken
+                <label>250<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+          </tr>
+          <tr>
+           <td>
+                <img src="images/Hamburger.jpeg" alt="Hamburger" /> Hamburger
+                <label>80<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+
+           <td>
+                <img src="images/Dim Sum.jpg" alt="Dim Sum" /> Dim Sum
+                <label>110<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+          </tr>
+          <tr>
+           <td>
+                <img src="images/Ramen.jpg" alt="Ramen" /> Ramen
+                <label>230<i class="fa-solid fa-dollar-sign"></i></label></td
+            ></a>
+           <td>
+                <img src="images/Peking Duck.jpg" alt="peking Duck" /> Peking Duck
+                <label>130<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+          </tr>
+          <tr>
+            <td>
+                <img src="images/Moussaka.jpg" alt="Moussaka" /> Moussaka
+                <label>90<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+           
+              <td>
+                <img src="images/Ceviche.jpg" alt="Ceviche" /> Ceviche
+                <label>225<i class="fa-solid fa-dollar-sign"></i></label></td
+            >
+          </tr>
+        </table>
+      </div>
+    </section>
+        <!-- popular items end -->
+
+    <!-- Testimonial Section -->
+    <section class="testimonial text-center py-5">
+      <div class="container">
+        <h6 class="text-warning">— Testimonial —</h6>
+        <h2 class="fw-bold mb-5">-Our Clients Say!!!-</h2>
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!-- Card 1 -->
+          
+              <div class="testimonial-card">
+              
+                <p>"The food was absolutely delicious and fresh. The service was fast and the staff were very friendly. I will definitely come back again!".</p>
+                <p>⭐⭐⭐⭐</p>
+                <div class="d-flex align-items-center mt-3">
+                  <img src="https://i.pravatar.cc/50?img=1" />
+                 
+                   
+                  <div class="ms-3 text-start">
+                       <h6>David Thompson</h6>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+           
+              <div class="testimonial-card ">
+                <p>"Great atmosphere and excellent presentation of dishes. The flavors were well-balanced and the restaurant was very clean. Highly recommended!".</p>
+                <p>⭐⭐⭐⭐⭐</p>
+                <div class="d-flex align-items-center mt-3">
+                  <img src="https://i.pravatar.cc/50?img=2" />
+                  <div class="ms-3 text-start">
+                    <h6>Michael Anderson</h6>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            
+              <div class="testimonial-card">
+                <p>"I really enjoyed my experience here. The menu has a lot of variety and everything I tried tasted amazing. Good value for money!".</p>
+                <p>⭐⭐⭐</p>
+                <div class="d-flex align-items-center mt-3">
+                  <img src="https://i.pravatar.cc/50?img=3" />
+                  <div class="ms-3 text-start">
+                    <h6>John Miller</h6>
+                
+                  </div>
+                </div>
+              </div>
+            </div>
+
+        
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+     <!-- Testimonial Section end -->
+  
+
+
+  
+     
+   
+
+ 
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <!-- Company -->
+          <div class="col-md-3">
+            <h5>Company</h5>
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="booktable.html">Reservation</a>
+      
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-3">
+            <h5>Contact</h5>
+            <p><i class="fa fa-map-marker-alt"></i>123 Street, cairo, Egypt</p>
+            <p><i class="fa fa-phone"></i>+012 345 67890</p>
+            <p><i class="fa fa-envelope"></i>restaurant@gmail.com</p>
+
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <!-- Opening -->
+          <div class="col-md-3">
+            <h5>Opening</h5>
+            <p>Monday - Saturday<br />09AM - 09PM</p>
+            <p>Sunday<br />10AM - 08PM</p>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-md-3">
+            <h5>Newsletter</h5>
+            <p>Be the first to know about our seasonal menus, events, and special promotions.
+We promise to send only tasty updates.</p>
+
+            <div class="newsletter d-flex">
+              <input type="email" placeholder="Your email" />
+              <button>SIGNUP</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="bottom-bar">
+          <p>© Resturant, All Right Reserved.</p>
+
+          <div class="bottom-links">
+            <a href="start.html">Home</a>
+            <a href="#">Cookies</a>
+            <a href="contactus.html">Help</a>
+            <a href="#">FAQs</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Button -->
+    <div class="scroll-top" onclick="scrollToTop()">↑</div>
+
+    <script>
+  //  up button
+      window.onscroll = function () {
+        let btn = document.querySelector(".scroll-top");
+        if (window.scrollY > 200) {
+          btn.style.display = "block";
+        } else {
+          btn.style.display = "none";
+        }
+      };
+
+      function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    
+  </body>
+
+
+</html>
+

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="bootstrap/all.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="booktable.css" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+  </head>
+
+<body>
+<!-- Navbar start-->
+    <nav class="navbar navbar-expand  bg-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="start.html">
+          <i class="fa-solid fa-utensils"></i>
+        </a>
+        
+
+        <ul class="navbar-nav ms-auto mb-0">
+          <li class="nav-item"><a class="nav-link" href="start.html">Home</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reveiw.html">Rating</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">Contact Us</a>
+          </li>
+        </ul>
+<!-- login button -->
+        <div class="d-flex align-items-center">
+          <!-- search button -->
+          <div class="search px-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+           <!-- search button end -->
+          
+         
+          <a href="signup.html" class="btn btn-warning rounded-pill">Login</a>
+        </div>
+      </div>
+      <!-- login button end -->
+       <div class="me-5 position-relative">
+  <i class="fa-solid fa-cart-plus fa-2x"></i>
+  <span id="cart-count" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+</div>
+     <!-- cart button start -->
+
+<!-- cart button end -->
+    </div>
+    </nav>
+    <!-- navbar end -->
+<div class="container booking-section">
+    <div class="row align-items-center">
+
+        <!-- image -->
+        <div class="col-md-6">
+            <img src="images/mohamed.jpeg" class="img-fluid" alt="reserved" id="klk">
+        </div>
+
+        <!-- form -->
+        <div class="col-md-6 booking-box p-4">
+
+            <p class="text-warning">Reservation</p>
+            <h2>Book A Table Online</h2>
+
+            <form>
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <input type="text" class="form-control" placeholder="Your Name">
+                    </div>
+
+                    <div class="col-md-6">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                    </div>
+
+                    <div class="col-md-6">
+                        <input type="datetime-local" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <select class="form-select">
+                            <option selected>No Of People</option>
+                            <option>People 1</option>
+                            <option>People 2</option>
+                            <option>People 3</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <textarea class="form-control" placeholder="Special Request"></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <button class="btn-book">BOOK NOW</button>
+                    </div>
+
+                </div>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

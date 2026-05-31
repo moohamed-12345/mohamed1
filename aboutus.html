@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+ <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="bootstrap/all.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+  </head>
+  
+      
+  </head>
+  <body>
+    <!-- Navbar start-->
+    <nav class="navbar navbar-expand  bg-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="start.html">
+          <i class="fa-solid fa-utensils" id="lll"></i>
+        </a>
+        
+
+        <ul class="navbar-nav ms-auto mb-0">
+          <li class="nav-item"><a class="nav-link" href="start.html">Home</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reveiw.html">Rating</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">Contact Us</a>
+          </li>
+        </ul>
+<!-- login button -->
+        <div class="d-flex align-items-center">
+          <!-- search button -->
+          <div class="search px-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+           <!-- search button end -->
+          
+         
+          <a href="signup.html" class="btn btn-warning rounded-pill">Login</a>
+        </div>
+      </div>
+      <!-- login button end -->
+       <div class="me-5 position-relative">
+  <i class="fa-solid fa-cart-plus fa-2x"></i>
+  <span id="cart-count" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+</div>
+     <!-- cart button start -->
+
+<!-- cart button end -->
+    </div>
+    </nav>
+    <!-- navbar end -->
+
+    <section class="about-section container">
+      <h2 class="text-center section-title" id="h2">About Us</h2>
+
+      <!-- Food Quality -->
+      <div class="row mb-5">
+        <div class="col-md-6">
+          <h4>🍽️ Premium Food Quality</h4>
+          <p>
+            We pride ourselves on delivering high-quality meals made from the
+            freshest ingredients. Every dish is crafted with passion, ensuring
+            both taste and nutrition.
+          </p>
+        </div>
+        <div class="col-md-6 highlight-box">
+          <h5>✔ Fresh Ingredients</h5>
+          <h5>✔ Hygienic Preparation</h5>
+          <h5>✔ Authentic Taste</h5>
+        </div>
+      </div>
+
+      <!-- Master Chefs -->
+      <div class="mb-5">
+        <h4 class="text-center mb-4">👨‍🍳 Our Master Chefs</h4>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card chef-card">
+              <img
+                src="images/chef1.jpeg"
+                class="card-img-top"
+                alt="Chef"
+              />
+              <div class="card-body text-center">
+                <h5>Chef Ahmed</h5>
+                <p>
+                  Specialist in Mediterranean cuisine with 15+ years of
+                  experience.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card chef-card">
+              <img
+                src="images/chef2.jpeg"
+                class="card-img-top"
+                alt="Chef"
+              />
+              <div class="card-body text-center">
+                <h5>Chef Maria</h5>
+                <p>Expert in Italian dishes and gourmet desserts.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card chef-card">
+              <img
+                src="images/chef3.jpeg"
+                class="card-img-top"
+                alt="Chef"
+              />
+              <div class="card-body text-center">
+                <h5>Chef John</h5>
+                <p>Grill master known for signature BBQ flavors.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Online Ordering -->
+      <div class="text-center mb-5">
+        <h4>🛒 Order Online</h4>
+        <p>Enjoy our delicious meals from the comfort of your home.</p>
+       <a href="menu.html"> <button class="btn btn-warning" >Order Now</button></a>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="text-center">
+        <p>
+          Need help?
+          <a href="contactus.html" class="support-link"
+            >Contact Customer Support</a
+          >
+        </p>
+      </div>
+    </section>
+
+   
+  </body>
+</html>

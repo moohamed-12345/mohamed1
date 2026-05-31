@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="bootstrap/all.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="menu.css" />
+     <script src="menu.js"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+  
+
+
+  
+</head>
+
+<body>
+
+ <!-- Navbar start-->
+    <nav class="navbar navbar-expand  bg-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="start.html">
+          <i class="fa-solid fa-utensils" id="lll"></i>
+        </a>
+        
+
+        <ul class="navbar-nav ms-auto mb-0">
+          <li class="nav-item"><a class="nav-link" href="start.html">Home</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reveiw.html">Rating</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">Contact Us</a>
+          </li>
+        </ul>
+<!-- login button -->
+        <div class="d-flex align-items-center">
+          <!-- search button -->
+          <div class="search px-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+           <!-- search button end -->
+          
+         
+          <a href="signup.html" class="btn btn-warning rounded-pill">Login</a>
+        </div>
+      </div>
+      <!-- login button end -->
+       <div class="me-5 position-relative">
+  <i class="fa-solid fa-cart-plus fa-2x"></i>
+  <span id="cart-count" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+</div>
+     <!-- cart button start -->
+
+<!-- cart button end -->
+    </div>
+    </nav>
+    <!-- navbar end -->
+
+<!-- Title -->
+<div class="container text-center my-4">
+  <h2 id="bbb">Menu</h2>
+</div>
+
+<!-- Categories -->
+<div class="container text-center categories mb-4">
+  <button class="btn btn-primary m-2 active" onclick="filterMenu('all', event)">All</button>
+  <button class="btn btn-warning m-2" onclick="filterMenu('pizza', event)">main dishes</button>
+  <button class="btn btn-success m-2" onclick="filterMenu('drinks', event)">Drinks</button>
+  <button class="btn btn-danger m-2" onclick="filterMenu('dessert', event)">Dessert</button>
+</div>
+
+<!-- Menu -->
+<div class="container">
+  <div class="row g-4">
+
+    <!-- Pizza -->
+    <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/margita.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Margherita</h5>
+          <p><label>80<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Margherita')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/peppe.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Pepperoni</h5>
+          <p><label>150<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Pepperoni')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drinks -->
+    <div class="col-md-4 menu-item drinks">
+      <div class="card shadow">
+        <img src="images/cola.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Cola</h5>
+          <p><label>70<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Cola')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 menu-item drinks">
+      <div class="card shadow">
+        <img src="images/orange.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Orange Juice</h5>
+          <p><label>90<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Orange Juice')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dessert -->
+    <div class="col-md-4 menu-item dessert">
+      <div class="card shadow">
+        <img src="images/choco.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Chocolate Cake</h5>
+          <p><label>130<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Chocolate Cake')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 menu-item dessert">
+      <div class="card shadow">
+        <img src="images/cake.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Cheesecake</h5>
+          <p><label>200<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Cheesecake')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+         <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/Tacos.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Tacos</h5>
+          <p><label>110<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Tacos')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/Suchi.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Suchi</h5>
+          <p><label>180<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Suchi')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/Croissant.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Croissant</h5>
+          <p><label>110<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Croissant')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/Paella.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Paella</h5>
+          <p><label>300<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Paella')">Add to Cart</button>
+        </div>
+         </div>
+      </div>
+          <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/Butter Chicken.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>ButterChicken</h5>
+          <p><label>250<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('ButterChicken')">Add to Cart</button>
+        </div>
+        </div>
+      </div>
+          <div class="col-md-4 menu-item pizza">
+      <div class="card shadow">
+        <img src="images/Hamburger.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Hamburger</h5>
+          <p><label>80<i class="fa-solid fa-dollar-sign"></i></label></p>
+          <button class="btn btn-success" onclick="addToCart('Hamburger')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    
+   
+
+  </div>
+</div>
+
+</body>
+</html>

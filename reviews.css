@@ -1,0 +1,86 @@
+body {
+  font-family: Arial;
+  background-color: #f9f9f9;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(254, 157, 30);
+  font-family: "Playwrite DE SAS", cursive;
+  font-size: 60px;
+  
+}
+
+h2 {
+  color: #555;
+}
+
+#reviewsContainer {
+  max-width: 600px;
+  margin: auto;
+}
+
+.review {
+  border: 3px solid #e0e0e0;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.review h3 {
+  margin: 0;
+  color: #222;
+}
+
+.review p {
+  margin: 5px 0;
+}
+
+.boxes {
+  width: 293px;
+  padding: 8px;
+  margin-top: 30px;
+  border-radius: 10px;
+  margin-left: 13px;
+transition: 0.3;
+ 
+}
+
+
+#reviewForm{
+    background-color: rgba(200, 199, 199, 0.468);
+    height: 350px;
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+#submitBtn{
+    font-size: 25px;
+}
+
+
+
+button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 250px;
+  border-radius: 15px;
+  margin-left: 30px;
+  margin-top: 30px;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}

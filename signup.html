@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="bootstrap/all.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="signup.css" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+  </head>
+
+<body>
+ <!-- Navbar start-->
+    <nav class="navbar navbar-expand  bg-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="start.html">
+          <i class="fa-solid fa-utensils" id="lll"></i>
+        </a>
+        
+
+        <ul class="navbar-nav ms-auto mb-0">
+          <li class="nav-item"><a class="nav-link" href="start.html">Home</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reveiw.html">Rating</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">Contact Us</a>
+          </li>
+        </ul>
+<!-- login button -->
+        <div class="d-flex align-items-center">
+          <!-- search button -->
+          <div class="search px-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+           <!-- search button end -->
+          
+         
+          <a href="signup.html" class="btn btn-warning rounded-pill">Login</a>
+        </div>
+      </div>
+      <!-- login button end -->
+       <div class="me-5 position-relative">
+  <i class="fa-solid fa-cart-plus fa-2x"></i>
+  <span id="cart-count" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+</div>
+     <!-- cart button start -->
+
+<!-- cart button end -->
+    </div>
+    </nav>
+    <!-- navbar end -->
+
+
+<div class="box">
+
+    <!-- login -->
+    <div id="login">
+        <h4>Login</h4>
+
+        <input type="email" id="loginEmail" class="form-control" placeholder="email">
+        <input type="password" id="loginPassword" class="form-control" placeholder="password">
+
+        <button class="btn btn-warning w-100" onclick="login()">login</button>
+
+        <p>no account? <a onclick="showSignup()">signup</a></p>
+    </div>
+
+    <!-- signup -->
+    <div id="signup" style="display:none;">
+        <h4>Signup</h4>
+
+        <input type="text" id="signupName" class="form-control" placeholder="name">
+        <input type="email" id="signupEmail" class="form-control" placeholder="email">
+        <input type="password" id="signupPassword" class="form-control" placeholder="password">
+
+        <button class="btn btn-warning w-100" onclick="signup()">signup</button>
+
+        <p>have account? <a onclick="showLogin()">login</a></p>
+    </div>
+
+</div>
+
+<script>
+
+function showSignup(){
+    document.getElementById("login").style.display = "none";
+    document.getElementById("signup").style.display = "block";
+}
+
+function showLogin(){
+    document.getElementById("signup").style.display = "none";
+    document.getElementById("login").style.display = "block";
+}
+
+function signup(){
+    var email = document.getElementById("signupEmail").value;
+    var password = document.getElementById("signupPassword").value;
+
+    if(email != "" && password != ""){
+        localStorage.setItem("userEmail", email);
+        localStorage.setItem("userPassword", password);
+
+        alert("signup done");
+        showLogin();
+    }else{
+        alert("enter data");
+    }
+}
+
+function login(){
+    var email = document.getElementById("loginEmail").value;
+    var password = document.getElementById("loginPassword").value;
+
+    var savedEmail = localStorage.getItem("userEmail");
+    var savedPassword = localStorage.getItem("userPassword");
+
+    if(email == savedEmail && password == savedPassword){
+        alert("login success");
+    }else{
+        alert("wrong email or password");
+    }
+}
+
+</script>
+
+</body>
+</html>

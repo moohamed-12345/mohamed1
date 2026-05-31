@@ -1,0 +1,360 @@
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background-color: rgb(105, 105, 176);
+  height: 40px;
+  margin-top: 10px;
+}
+
+.hero {
+  padding: 60px 0;
+}
+.navbar .navbar-nav .nav-link {
+  color: black;
+}
+
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .link:hover {
+  color: #33d1cc;
+}
+.navbar .search {
+  border-left: 1px solid #33d1cc;
+}
+
+.text-box {
+  text-align: left;
+}
+
+.img-box img {
+  width: 400px;
+  height: 300px;
+  display: block;
+  margin-left: auto;
+
+  transform: translateY(-180px);
+  border-radius: 30px;
+}
+.popularItems h1 {
+  text-align: center;
+  transform: translateY(-180px);
+  font-family: "Playwrite DE SAS", cursive;
+  color: rgb(254, 157, 30);
+}
+
+.males {
+  width: 100%;
+  padding: 10px 10px 0;
+  transform: translateY(-180px);
+  font-family: "Playwrite DE SAS", cursive;
+}
+
+.males table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 30px;
+  background-color: white;
+}
+
+.males td {
+  padding: 20px 40px 20px 0;
+
+  border: 1px solid #ddd;
+}
+
+.males td:hover {
+  background-color: #eaeaea;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.males td img {
+  height: 50px;
+  width: 70px;
+  border-radius: 7px;
+  transform: translateX(-30px);
+}
+.males td label {
+  color: rgb(254, 157, 30);
+}
+
+.testimonial {
+  background: #f8f9fa;
+  transform: translateY(-180px);
+}
+.testimonial h2 {
+  font-family: "Playwrite DE SAS", cursive;
+  color: rgb(254, 157, 30);
+  transform: translatey(30px);
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+  height: 100%;
+  border: solid 1px rgb(254, 157, 30);
+}
+.testimonial-card :hover {
+  background-color: #eaeaea;
+  transition: 0.3s;
+  cursor: pointer;
+  border: solid 1px rgb(254, 157, 30);
+}
+
+.testimonial-card img {
+  border-radius: 50%;
+}
+
+.footer {
+  background: #0b1c2c;
+  color: #fff;
+  padding: 60px 0 20px;
+}
+
+.footer h5 {
+  color: #f5a623;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.footer a:hover {
+  color: #f5a623;
+}
+
+.footer i {
+  margin-right: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  text-align: center;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  margin-right: 5px;
+  color: #fff;
+}
+
+.social-icons a:hover {
+  background: #f5a623;
+  border-color: #f5a623;
+}
+
+.newsletter input {
+  border: none;
+  padding: 10px;
+  width: 70%;
+}
+
+.newsletter button {
+  background: #f5a623;
+  border: none;
+  padding: 10px 15px;
+  color: #fff;
+}
+
+.bottom-bar {
+  border-top: 1px solid #444;
+  margin-top: 40px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.bottom-links a {
+  margin-left: 15px;
+}
+
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #f5a623;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: none;
+}
+.categories button.active {
+  border: 2px solid black;
+}
+
+.card {
+  border: 2px solid#ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  height: 100%;
+}
+
+.card:hover {
+  transform: scale(0.95);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.food-img {
+  height: 200%;
+  width: 100%;
+  object-fit: cover;
+}
+#h2 {
+  font-family: "Playwrite DE SAS", cursive;
+  color: rgb(254, 157, 30);
+  font-size: 80px;
+}
+
+.about-section {
+  padding: 60px 20px;
+  background: #e0ded6;
+}
+
+.section-title {
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.chef-card {
+  transition: transform 0.3s ease;
+}
+
+.chef-card:hover {
+  transform: scale(1.05);
+}
+
+.highlight-box {
+  background-color: rgba(200, 199, 199, 0.468);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.btn-custom {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+}
+
+.btn-custom:hover {
+  background-color: #c82333;
+}
+
+.support-link {
+  text-decoration: none;
+  font-weight: bold;
+  color: #dc3545;
+}
+
+.support-link:hover {
+  text-decoration: underline;
+}
+
+.custom-form {
+  background-color: rgba(200, 199, 199, 0.468);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+#ccc {
+  color: rgb(254, 157, 30);
+  font-family: "Playwrite DE SAS", cursive;
+  font-size: 60px;
+}
+
+.custom-form .form-control {
+  border-radius: 15px;
+  padding: 12px;
+  border: 2px solid #ccc;
+  transition: 0.3s;
+}
+
+.custom-form .form-control:focus {
+  border-color: #a5b68d;
+  box-shadow: none;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #f6c453, #e2a93b);
+  border: none;
+  border-radius: 30px;
+  padding: 12px;
+  font-size: 18px;
+  color: white;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+h2 {
+  font-weight: bold;
+}
+
+.cart-box {
+  position: absolute;
+  right: 20px;
+  top: 70px;
+  width: 250px;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.cart-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-box li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-box {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  width: 250px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.cart-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-box li {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-box li:last-child {
+  border-bottom: none;
+}
+#lll{
+  color: black;
+}

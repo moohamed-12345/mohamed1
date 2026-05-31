@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+ <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="bootstrap/all.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="reviews.css" />
+   
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+  </head>
+
+
+<body>
+  <!-- Navbar start-->
+    <nav class="navbar navbar-expand  bg-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="start.html">
+          <i class="fa-solid fa-utensils" id="lll"></i>
+        </a>
+        
+
+        <ul class="navbar-nav ms-auto mb-0">
+          <li class="nav-item"><a class="nav-link" href="start.html">Home</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reveiw.html">Rating</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">Contact Us</a>
+          </li>
+        </ul>
+<!-- login button -->
+        <div class="d-flex align-items-center">
+          <!-- search button -->
+          <div class="search px-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+           <!-- search button end -->
+          
+         
+          <a href="signup.html" class="btn btn-warning rounded-pill">Login</a>
+        </div>
+      </div>
+      <!-- login button end -->
+       <div class="me-5 position-relative">
+  <i class="fa-solid fa-cart-plus fa-2x"></i>
+  <span id="cart-count" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    0
+  </span>
+</div>
+     <!-- cart button start -->
+
+<!-- cart button end -->
+    </div>
+    </nav>
+    <!-- navbar end -->
+
+
+    <h1>Customer Reviews</h1>
+    <div id="reviewsContainer">
+    </div>
+
+  
+    <hr/>
+    <h2>Add Your Review</h2>
+    <form id="reviewForm">
+        <input type="text" id="username" placeholder="Your Name" required class="boxes">
+        <textarea id="comment" placeholder="Your Review" required class="boxes"></textarea>
+
+        <select id="rating" class="boxes">
+            <option value="5">⭐⭐⭐⭐⭐ </option>
+            <option value="4"> ⭐⭐⭐⭐ </option>
+            <option value="3"> ⭐⭐⭐ </option>
+            <option value="2"> ⭐⭐ </option>
+            <option value="1"> ⭐ </option>
+        </select>
+        
+          <button id="submitBtn" type="submit">submit</button>
+        
+
+    </form>
+    <p id="message"></p>
+
+    <script src="reviews.js"></script>
+
+</body>

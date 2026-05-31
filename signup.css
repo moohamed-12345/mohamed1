@@ -1,0 +1,86 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: #f3f3f3;
+}
+
+
+
+
+
+.search i{
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+
+/* cart */
+.fa-cart-plus{
+    cursor: pointer;
+}
+
+/* login box */
+.box{
+    width: 450px;
+    margin: 80px auto;
+    background-color: #dddddd;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* titles */
+.box h4{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+    color: orange;
+    font-weight: bold;
+}
+
+/* inputs */
+.form-control{
+    height: 60px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    border: 2px solid #cfcfcf;
+    box-shadow: none;
+}
+
+.form-control:focus{
+    border-color: orange;
+    box-shadow: 0 0 10px rgba(255,165,0,0.4);
+}
+
+/* buttons */
+.box button{
+    height: 55px;
+    border-radius: 30px;
+    font-size: 22px;
+    margin-top: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+.box button:hover{
+    transform: scale(1.03);
+}
+
+/* links */
+.box p{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.box a{
+    color: orange;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.box a:hover{
+    text-decoration: underline;
+}
